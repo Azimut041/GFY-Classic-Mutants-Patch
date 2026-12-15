@@ -77,14 +77,5 @@ Thanks to the original creators and maintainers of:
 
 - GFY Anomaly.
 - S.T.A.L.K.E.R. G.A.M.M.A.
-- Original S.T.A.L.K.E.R. mutant assets.
 
 This is an unofficial community project and is not affiliated with the original developers.
-
-## License and permissions
-
-This addon contains configuration changes based on third-party projects.
-
-Redistribution of original or modified third-party files is subject to their respective authors' permissions.
-
-No ownership of original GFY or G.A.M.M.A. assets is claimed.
