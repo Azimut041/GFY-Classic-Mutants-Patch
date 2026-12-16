@@ -73,5 +73,5 @@ GFY — Classic Mutants Patch — неофициальный аддон для G
 
 Благодарим авторов и разработчиков:
 
-- GFY Anomaly.
+- GFY.
 - S.T.A.L.K.E.R. G.A.M.M.A.
