@@ -10,8 +10,6 @@
 - [Discussions & Feedback](https://github.com/Azimut041/GFY-Classic-Mutants-Patch/discussions)
 - [Bug Reports](https://github.com/Azimut041/GFY-Classic-Mutants-Patch/discussions/categories/bug-reports)
 
-*Bring the classic creatures back to the Zone.*
-
 ## About the project
 
 GFY — Classic Mutants Patch is an unofficial addon for GFY and S.T.A.L.K.E.R. G.A.M.M.A.
