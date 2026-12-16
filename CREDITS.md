@@ -3,7 +3,7 @@
 ## 🇬🇧 English
 
 ### GFY
-Special thanks to **Nestandart_5443** and the entire GFY development team for creating GFY.
+Special thanks to entire development team GFY.
 
 Original project:
 https://www.moddb.com/mods/gfya-by-nestandart-5443
@@ -22,7 +22,7 @@ https://discord.gg/stalker-gamma
 ## 🇷🇺 Русский
 
 ### GFY
-Особая благодарность **Nestandart_5443** и всей команде разработчиков GFY.
+Особая благодарность всей команде разработчиков GFY.
 
 Оригинальный проект:
 https://www.moddb.com/mods/gfya-by-nestandart-5443
