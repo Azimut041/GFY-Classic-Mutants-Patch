@@ -73,5 +73,5 @@ Existing mutants in a save may retain their previous appearance. Newly spawned m
 
 Thanks to the original creators and maintainers of:
 
-- GFY Anomaly.
+- GFY.
 - S.T.A.L.K.E.R. G.A.M.M.A.
