@@ -2,7 +2,7 @@
 
 ## 🇬🇧 English
 
-### GFY ANOMALY
+### GFY
 Special thanks to **Nestandart_5443** and the entire GFY development team for creating GFY.
 
 Original project:
@@ -21,7 +21,7 @@ https://discord.gg/stalker-gamma
 
 ## 🇷🇺 Русский
 
-### GFY ANOMALY
+### GFY
 Особая благодарность **Nestandart_5443** и всей команде разработчиков GFY.
 
 Оригинальный проект:
