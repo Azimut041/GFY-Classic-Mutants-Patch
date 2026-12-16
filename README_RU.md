@@ -7,7 +7,8 @@
 
 [🇬🇧 English](README.md) | [🇷🇺 Русский](README_RU.md)
 
-*Вернём классическую фауну в Зону.*
+- [Обсуждения и отзывы](https://github.com/Azimut041/GFY-Classic-Mutants-Patch/discussions)
+- [Сообщить об ошибке](https://github.com/Azimut041/GFY-Classic-Mutants-Patch/discussions/categories/bug-reports)
 
 ## О проекте
 
