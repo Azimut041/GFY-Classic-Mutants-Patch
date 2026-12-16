@@ -1,6 +1,6 @@
 # GFY — Classic Mutants Patch
 
-**Версия:** 1.0 Beta  
+**Версия:** 1.1
 **Автор:** Azimut041  
 **Игра:** S.T.A.L.K.E.R. Anomaly / G.A.M.M.A.  
 **Аддон:** GFY Anomaly
