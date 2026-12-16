@@ -38,7 +38,6 @@ All other classic mutants remain untouched.
 - Classic replacement mutant characteristics.
 - Legacy spawn identifiers preserved where required.
 - Existing loot mechanics retained where compatible.
-- Debug Spawner compatibility.
 - MO2 installation.
 
 ## Installation
@@ -48,8 +47,6 @@ All other classic mutants remain untouched.
 3. Enable the addon.
 4. Place it below GFY and other mods modifying the same creature configurations.
 5. Check file conflicts in MO2.
-
-A separate MO2 test profile and a backup of existing saves are recommended.
 
 ## Compatibility
 
