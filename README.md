@@ -68,10 +68,3 @@ The beta has undergone manual in-game testing:
 Long-term A-Life behavior and compatibility with every quest have not yet been fully verified.
 
 Existing mutants in a save may retain their previous appearance. Newly spawned mutants use the active configurations.
-
-## Credits
-
-Thanks to the original creators and maintainers of:
-
-- GFY.
-- S.T.A.L.K.E.R. G.A.M.M.A.
